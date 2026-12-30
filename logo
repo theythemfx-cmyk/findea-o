@@ -297,7 +297,7 @@
 </head>
 <body>
   <main class="app-shell">
-    <section id="stage" class="stage-frame is-playing" aria-label="Felicitación animada Año Nuevo 2027 Day &amp; Them">
+    <section id="stage" class="stage-frame is-playing" aria-label="Felicitación animada Año Nuevo 2027 They &amp; Them">
       <canvas id="fxCanvas"></canvas>
       <div class="flash-overlay" aria-hidden="true"></div>
       <div class="shockwave" aria-hidden="true"></div>
@@ -322,7 +322,7 @@
 
         <footer class="copy-block">
           <h1 class="headline">Feliz Año 2027</h1>
-          <p class="dedication">Feliz año a todos mis clientes, son los deseos de Day &amp; Them.</p>
+          <p class="dedication">Feliz año a todos mis clientes, son los deseos de They &amp; Them Bazar Novedades.</p>
           <p class="quote">
             Que cada meta se cumpla con fuerza, que nunca falte salud ni propósito y que este 2027 nos encuentre creciendo juntos.
           </p>
